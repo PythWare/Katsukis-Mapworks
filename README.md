@@ -4,7 +4,7 @@ Katsuki's Mapworks is a 3D map editor for State Of Decay 1 written in Dart, it h
 
 # Katsuki's purpose
 
-Katsuki's Mapworks will allow modding the maps of State Of Decay 1. You can mod the existing models (move, remove, etc), add new models, etc
+Katsuki's Mapworks will allow modding the maps of State Of Decay 1. You can mod the existing models (move, remove, etc), terrain, pathfinding, add new models, etc
 
 # Dependencies
 
@@ -16,16 +16,14 @@ Katsuki's Mapworks doesnt use Flutter, I built this with windows in mind since I
 
 # GUI examples of the software and ingame results
 
-<img width="1916" height="1077" alt="map1" src="https://github.com/user-attachments/assets/b68b5fa2-dc47-4e3f-96a3-0bc86970e771" />
+<img width="1917" height="1074" alt="nmap1" src="https://github.com/user-attachments/assets/029a91d2-2727-43ac-aa45-09b1e763e791" />
 
-<img width="1912" height="1068" alt="map2" src="https://github.com/user-attachments/assets/42286336-26de-4d9d-8040-dc35337ef8d4" />
+<img width="1911" height="1069" alt="nmap2" src="https://github.com/user-attachments/assets/822137bb-eed5-4dc9-9bf4-2d43577dde7e" />
 
-<img width="1903" height="1075" alt="map3" src="https://github.com/user-attachments/assets/9a230af8-e3ad-4f16-ab16-09cc602eb5ef" />
+<img width="1913" height="1075" alt="map5" src="https://github.com/user-attachments/assets/7ebcab7b-c893-469a-93b5-294a1121be22" />
 
-<img width="1906" height="1071" alt="map4" src="https://github.com/user-attachments/assets/2a400dba-014f-4ea3-8756-7ea499f33c08" />
+<img width="1600" height="900" alt="20261207133516_1" src="https://github.com/user-attachments/assets/1528cf34-c5c2-48e5-80f0-41f78f3b2c81" />
 
 <img width="1600" height="900" alt="20261206172947_1" src="https://github.com/user-attachments/assets/ab6c3833-2634-4991-832e-bbdded44ee27" />
-
-<img width="1600" height="900" alt="20261206173002_1" src="https://github.com/user-attachments/assets/68908cab-d061-40fb-ac63-fe7a652394dc" />
 
 <img width="1600" height="900" alt="20261206173033_1" src="https://github.com/user-attachments/assets/36358cdc-c19f-45a4-8c99-a26320e809f3" />
